@@ -1,0 +1,132 @@
+
+<!DOCTYPE html>
+<html lang="en" class="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>tube-view | Advanced Analytics</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <!-- The Elite 6 Arabic Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Alexandria:wght@400;700;900&family=Almarai:wght@300;400;700&family=Aref+Ruqaa:wght@400;700&family=Cairo:wght@400;700;900&family=IBM+Plex+Sans+Arabic:wght@300;400;600;700&family=Noto+Sans+Arabic:wght@400;700;900&family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <style>
+      :root {
+        --color-brand: #ff0000;
+        --color-dark: #0f0f0f;
+        --color-panel: #1f1f1f;
+      }
+      body {
+        background-color: var(--color-dark);
+        color: #ffffff;
+        font-family: 'Inter', sans-serif;
+        overflow-x: hidden;
+        /* Strict Non-Selectable Rule */
+        user-select: none !important;
+        -webkit-user-select: none !important;
+        -moz-user-select: none !important;
+        -ms-user-select: none !important;
+      }
+
+      /* Allow selection only for inputs, textareas, and code snippets for utility */
+      input, textarea, pre, code {
+        user-select: text !important;
+        -webkit-user-select: text !important;
+        -moz-user-select: text !important;
+        -ms-user-select: text !important;
+      }
+
+      /* Global Focus Glow Effect for all Inputs and Textareas */
+      input:focus, textarea:focus, select:focus {
+        outline: none !important;
+        /* Subtle base glow */
+        box-shadow: 0 0 15px rgba(255, 0, 0, 0.3) !important;
+        border-color: rgba(255, 0, 0, 0.6) !important;
+        transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1) !important;
+      }
+
+      /* Premium Master Glow for Parent Containers (Search Bars & Forms) */
+      div:has(> input:focus), 
+      div:has(> textarea:focus),
+      form:has(input:focus),
+      .glass-panel:has(input:focus),
+      .glass-panel:has(textarea:focus) {
+        box-shadow: 0 0 35px rgba(255, 0, 0, 0.25) !important;
+        border-color: rgba(255, 0, 0, 0.5) !important;
+        background-color: rgba(255, 0, 0, 0.02) !important;
+        transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1) !important;
+      }
+
+      .font-alex { font-family: 'Alexandria', sans-serif; }
+      .font-cairo { font-family: 'Cairo', sans-serif; }
+      .font-almarai { font-family: 'Almarai', sans-serif; }
+      .font-ibm { font-family: 'IBM Plex Sans Arabic', sans-serif; }
+      .font-noto { font-family: 'Noto Sans Arabic', sans-serif; }
+      .font-aref { font-family: 'Aref Ruqaa', serif; }
+
+      body[dir="rtl"] { font-family: 'Almarai', sans-serif; }
+      body[dir="rtl"] h1 { font-family: 'Alexandria', sans-serif; }
+      
+      @keyframes sweepRTL {
+        0% { background-position: 200% center; }
+        100% { background-position: -200% center; }
+      }
+      
+      .brand-shimmer {
+        background: linear-gradient(
+          to right, 
+          #ffffff 10%, 
+          #ff4d4d 30%, 
+          #ff0000 50%, 
+          #ff4d4d 70%, 
+          #ffffff 90%
+        );
+        background-size: 200% auto;
+        -webkit-background-clip: text;
+        background-clip: text;
+        color: transparent;
+        animation: sweepRTL 3s linear infinite;
+        filter: drop-shadow(0 0 15px rgba(255, 0, 0, 0.5));
+        display: inline-block;
+        font-weight: 900;
+      }
+
+      .glass-panel {
+        background: rgba(31, 31, 31, 0.7);
+        backdrop-filter: blur(10px);
+        border: 1px solid rgba(255, 255, 255, 0.05);
+      }
+      
+      .animate-slide-in {
+        animation: slideIn 0.5s ease-out forwards;
+      }
+      @keyframes slideIn {
+        from { opacity: 0; transform: translateY(20px); }
+        to { opacity: 1; transform: translateY(0); }
+      }
+      
+      ::-webkit-scrollbar { width: 8px; }
+      ::-webkit-scrollbar-track { background: #0f0f0f; }
+      ::-webkit-scrollbar-thumb { background: #333; border-radius: 4px; }
+    </style>
+
+<link rel="stylesheet" href="/index.css">
+  <script type="importmap">
+{
+  "imports": {
+    "react": "https://aistudiocdn.com/react@^19.2.0",
+    "react-dom/": "https://aistudiocdn.com/react-dom@^19.2.0/",
+    "react/": "https://aistudiocdn.com/react@^19.2.0/",
+    "react-router-dom": "https://aistudiocdn.com/react-router-dom@^7.9.6",
+    "lucide-react": "https://aistudiocdn.com/lucide-react@^0.554.0",
+    "@google/genai": "https://esm.run/@google/genai",
+    "html2canvas": "https://esm.run/html2canvas"
+  }
+}
+</script>
+  <script type="module" crossorigin src="/assets/index-B596fQ1C.js"></script>
+</head>
+  <body>
+    <div id="root"></div>
+</body>
+</html>
